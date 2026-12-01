@@ -30,7 +30,7 @@ x install SchemaCrawler
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/11 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ x install SchemaCrawler
 ## 发布
 
 - **最新版本**: `early-access-release` (2026-11-23)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 1,840 · **Fork**: 206 · **开放 issue**: 425 · **贡献者**: 3
+- **Star**: 1,841 · **Fork**: 207 · **开放 issue**: 425 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 259 · **已合并 PR**: 1136 · **开放 PR**: 0 · **已关闭 issue**: 425 · **开放 issue**: 0 · **提交数**: 12162
+- **发布数**: 259 · **已合并 PR**: 1138 · **开放 PR**: 1 · **已关闭 issue**: 425 · **开放 issue**: 0 · **提交数**: 12164
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 34 | 0 | 0 | 0 | 64 |
-| last60d | 2026-10-01 | 6 | 54 | 0 | 0 | 0 | 121 |
-| 90d | 2026-09-01 | 14 | 92 | 0 | 3 | 0 | 188 |
-| last180d | 2026-06-03 | 20 | 188 | 0 | 5 | 0 | 537 |
-| 360d | 2025-12-05 | 40 | 336 | 0 | 10 | 0 | 862 |
-| last720d | 2024-12-10 | 66 | 633 | 0 | 25 | 0 | 2319 |
+| 30d | 2026-11-01 | 4 | 36 | 1 | 0 | 0 | 66 |
+| last60d | 2026-10-02 | 6 | 56 | 1 | 0 | 0 | 123 |
+| 90d | 2026-09-02 | 14 | 92 | 1 | 3 | 0 | 190 |
+| last180d | 2026-06-04 | 20 | 190 | 1 | 5 | 0 | 539 |
+| 360d | 2025-12-06 | 40 | 336 | 1 | 10 | 0 | 864 |
+| last720d | 2024-12-11 | 66 | 635 | 1 | 25 | 0 | 2307 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ SchemaCrawler 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:08:18Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:13:56Z._
