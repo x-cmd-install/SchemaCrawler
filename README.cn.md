@@ -14,12 +14,12 @@ x install SchemaCrawler
 
 ## 代码洞察
 
-合计: **119,223** 行代码（覆盖前 5 种语言、共 **880** 个文件）。
+合计: **119,329** 行代码（覆盖前 5 种语言、共 **881** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Html | 58,052 | 0 | 3,410 | 48 |
-| Java | 44,545 | 6,519 | 9,181 | 613 |
+| Java | 44,651 | 6,531 | 9,196 | 614 |
 | Sql | 4,946 | 751 | 366 | 154 |
 | Json | 4,253 | 0 | 0 | 13 |
 | Yaml | 2,878 | 92 | 1 | 52 |
@@ -42,8 +42,8 @@ x install SchemaCrawler
 
 ## 发布
 
-- **最新版本**: `early-access-release` (2026-11-23)
-- **最近提交**: 2026-12-06
+- **最新版本**: `early-access-release` (2026-12-07)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 2 个
 
 ## 流行度
@@ -52,25 +52,25 @@ x install SchemaCrawler
 
 ## 累计统计
 
-- **发布数**: 259 · **已合并 PR**: 1147 · **开放 PR**: 0 · **已关闭 issue**: 425 · **开放 issue**: 0 · **提交数**: 12189
+- **发布数**: 260 · **已合并 PR**: 1149 · **开放 PR**: 0 · **已关闭 issue**: 425 · **开放 issue**: 0 · **提交数**: 12195
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 44 | 0 | 0 | 0 | 73 |
-| last60d | 2026-10-07 | 6 | 63 | 0 | 0 | 0 | 127 |
-| 90d | 2026-09-07 | 13 | 93 | 0 | 3 | 0 | 190 |
-| last180d | 2026-06-09 | 20 | 194 | 0 | 5 | 0 | 557 |
-| 360d | 2025-12-11 | 40 | 345 | 0 | 10 | 0 | 881 |
-| last720d | 2024-12-16 | 66 | 639 | 0 | 24 | 0 | 2307 |
+| 30d | 2026-11-08 | 5 | 39 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-09 | 7 | 65 | 0 | 0 | 0 | 133 |
+| 90d | 2026-09-09 | 14 | 95 | 0 | 3 | 0 | 196 |
+| last180d | 2026-06-11 | 21 | 196 | 0 | 5 | 0 | 563 |
+| 360d | 2025-12-13 | 41 | 345 | 0 | 10 | 0 | 887 |
+| last720d | 2024-12-18 | 66 | 640 | 0 | 24 | 0 | 2304 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [schemacrawler-18.0.4-bin.zip](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.4/schemacrawler-18.0.4-bin.zip) | 293.6 MiB | `other` |
-| [schemacrawler-18.0.4-bin.zip.SHA-512](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.4/schemacrawler-18.0.4-bin.zip.SHA-512) | 129 B | `other` |
+| [schemacrawler-18.0.5-bin.zip](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.5/schemacrawler-18.0.5-bin.zip) | 295.0 MiB | `other` |
+| [schemacrawler-18.0.5-bin.zip.SHA-512](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.5/schemacrawler-18.0.5-bin.zip.SHA-512) | 129 B | `other` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ SchemaCrawler 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:16:54Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:49:13Z._

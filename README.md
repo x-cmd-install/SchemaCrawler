@@ -14,12 +14,12 @@ x install SchemaCrawler
 
 ## Code insight
 
-Total: **119,223** lines of code across **880** files in the top 5 languages.
+Total: **119,329** lines of code across **881** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 58,052 | 0 | 3,410 | 48 |
-| Java | 44,545 | 6,519 | 9,181 | 613 |
+| Java | 44,651 | 6,531 | 9,196 | 614 |
 | Sql | 4,946 | 751 | 366 | 154 |
 | Json | 4,253 | 0 | 0 | 13 |
 | Yaml | 2,878 | 92 | 1 | 52 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `early-access-release` (2026-11-23)
-- **Last commit**: 2026-12-06
+- **Latest**: `early-access-release` (2026-12-07)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,25 +52,25 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1147 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12189
+- **Releases**: 260 · **Merged PRs**: 1149 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12195
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 44 | 0 | 0 | 0 | 73 |
-| last60d | 2026-10-07 | 6 | 63 | 0 | 0 | 0 | 127 |
-| 90d | 2026-09-07 | 13 | 93 | 0 | 3 | 0 | 190 |
-| last180d | 2026-06-09 | 20 | 194 | 0 | 5 | 0 | 557 |
-| 360d | 2025-12-11 | 40 | 345 | 0 | 10 | 0 | 881 |
-| last720d | 2024-12-16 | 66 | 639 | 0 | 24 | 0 | 2307 |
+| 30d | 2026-11-08 | 5 | 39 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-09 | 7 | 65 | 0 | 0 | 0 | 133 |
+| 90d | 2026-09-09 | 14 | 95 | 0 | 3 | 0 | 196 |
+| last180d | 2026-06-11 | 21 | 196 | 0 | 5 | 0 | 563 |
+| 360d | 2025-12-13 | 41 | 345 | 0 | 10 | 0 | 887 |
+| last720d | 2024-12-18 | 66 | 640 | 0 | 24 | 0 | 2304 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [schemacrawler-18.0.4-bin.zip](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.4/schemacrawler-18.0.4-bin.zip) | 293.6 MiB | `other` |
-| [schemacrawler-18.0.4-bin.zip.SHA-512](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.4/schemacrawler-18.0.4-bin.zip.SHA-512) | 129 B | `other` |
+| [schemacrawler-18.0.5-bin.zip](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.5/schemacrawler-18.0.5-bin.zip) | 295.0 MiB | `other` |
+| [schemacrawler-18.0.5-bin.zip.SHA-512](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.0.5/schemacrawler-18.0.5-bin.zip.SHA-512) | 129 B | `other` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for SchemaCrawler lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:16:53Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:49:11Z._
