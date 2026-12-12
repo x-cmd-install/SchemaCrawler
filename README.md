@@ -14,12 +14,12 @@ x install SchemaCrawler
 
 ## Code insight
 
-Total: **119,914** lines of code across **886** files in the top 5 languages.
+Total: **124,794** lines of code across **942** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 58,052 | 0 | 3,410 | 48 |
-| Java | 45,085 | 6,568 | 9,282 | 619 |
+| Java | 49,931 | 7,512 | 10,053 | 675 |
 | Sql | 4,946 | 751 | 366 | 154 |
 | Json | 4,253 | 0 | 0 | 13 |
 | Yaml | 2,878 | 92 | 1 | 52 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `early-access-release` (2026-12-07)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 1153 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12205
+- **Releases**: 260 · **Merged PRs**: 1154 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12219
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 38 | 0 | 0 | 0 | 90 |
-| last60d | 2026-10-12 | 7 | 67 | 0 | 0 | 0 | 144 |
-| 90d | 2026-09-12 | 12 | 97 | 0 | 3 | 0 | 207 |
-| last180d | 2026-06-14 | 21 | 198 | 0 | 5 | 0 | 574 |
-| 360d | 2025-12-16 | 41 | 347 | 0 | 9 | 0 | 898 |
-| last720d | 2024-12-21 | 66 | 640 | 0 | 24 | 0 | 2308 |
+| 30d | 2026-11-12 | 4 | 39 | 0 | 0 | 0 | 104 |
+| last60d | 2026-10-13 | 7 | 66 | 0 | 0 | 0 | 158 |
+| 90d | 2026-09-13 | 12 | 97 | 0 | 3 | 0 | 221 |
+| last180d | 2026-06-15 | 21 | 198 | 0 | 5 | 0 | 588 |
+| 360d | 2025-12-17 | 41 | 348 | 0 | 9 | 0 | 912 |
+| last720d | 2024-12-22 | 66 | 641 | 0 | 24 | 0 | 2301 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for SchemaCrawler lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:56:02Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:38Z._
