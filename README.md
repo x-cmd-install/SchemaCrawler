@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 40 | 0 | 0 | 0 | 116 |
-| last60d | 2026-10-16 | 6 | 68 | 0 | 0 | 0 | 181 |
-| 90d | 2026-09-16 | 12 | 99 | 0 | 2 | 0 | 239 |
-| last180d | 2026-06-18 | 20 | 203 | 0 | 4 | 0 | 610 |
-| 360d | 2025-12-20 | 41 | 349 | 0 | 9 | 0 | 924 |
-| last720d | 2024-12-25 | 65 | 645 | 0 | 24 | 0 | 2320 |
+| 30d | 2026-11-16 | 4 | 38 | 0 | 0 | 0 | 116 |
+| last60d | 2026-10-17 | 6 | 67 | 0 | 0 | 0 | 181 |
+| 90d | 2026-09-17 | 12 | 99 | 0 | 2 | 0 | 239 |
+| last180d | 2026-06-19 | 20 | 203 | 0 | 4 | 0 | 610 |
+| 360d | 2025-12-21 | 41 | 349 | 0 | 9 | 0 | 924 |
+| last720d | 2024-12-26 | 65 | 645 | 0 | 24 | 0 | 2320 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for SchemaCrawler lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:16:55Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:09:09Z._
