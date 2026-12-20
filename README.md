@@ -14,12 +14,12 @@ x install SchemaCrawler
 
 ## Code insight
 
-Total: **130,550** lines of code across **960** files in the top 5 languages.
+Total: **131,630** lines of code across **969** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 62,223 | 0 | 3,534 | 48 |
-| Java | 51,338 | 7,951 | 10,298 | 693 |
+| Java | 52,422 | 8,054 | 10,464 | 702 |
 | Sql | 4,946 | 751 | 366 | 154 |
 | Json | 4,417 | 0 | 0 | 13 |
 | Yaml | 2,886 | 92 | 1 | 52 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `early-access-release` (2026-12-07)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-20
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 1,841 · **Forks**: 208 · **Open issues**: 425 · **Contributors**: 3
+- **Stars**: 1,842 · **Forks**: 208 · **Open issues**: 425 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 1161 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12251
+- **Releases**: 260 · **Merged PRs**: 1169 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12275
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 37 | 0 | 0 | 0 | 119 |
-| last60d | 2026-10-20 | 6 | 67 | 0 | 0 | 0 | 184 |
-| 90d | 2026-09-20 | 12 | 96 | 0 | 2 | 0 | 242 |
-| last180d | 2026-06-22 | 20 | 202 | 0 | 4 | 0 | 613 |
-| 360d | 2025-12-24 | 41 | 350 | 0 | 9 | 0 | 927 |
-| last720d | 2024-12-29 | 64 | 641 | 0 | 23 | 0 | 2307 |
+| 30d | 2026-11-20 | 3 | 45 | 0 | 0 | 0 | 125 |
+| last60d | 2026-10-21 | 6 | 75 | 0 | 0 | 0 | 190 |
+| 90d | 2026-09-21 | 10 | 102 | 0 | 1 | 0 | 244 |
+| last180d | 2026-06-23 | 20 | 210 | 0 | 4 | 0 | 629 |
+| 360d | 2025-12-25 | 41 | 358 | 0 | 9 | 0 | 925 |
+| last720d | 2024-12-30 | 63 | 649 | 0 | 23 | 0 | 2316 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for SchemaCrawler lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:02:30Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:09Z._
