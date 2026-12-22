@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,842 · **Forks**: 208 · **Open issues**: 425 · **Contributors**: 3
+- **Stars**: 1,843 · **Forks**: 208 · **Open issues**: 425 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 261 · **Merged PRs**: 1171 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12278
+- **Releases**: 261 · **Merged PRs**: 1171 · **Open PRs**: 2 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12278
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 45 | 0 | 0 | 0 | 128 |
-| last60d | 2026-10-22 | 7 | 76 | 0 | 0 | 0 | 193 |
-| 90d | 2026-09-22 | 11 | 101 | 0 | 1 | 0 | 247 |
-| last180d | 2026-06-24 | 21 | 212 | 0 | 4 | 0 | 632 |
-| 360d | 2025-12-26 | 42 | 360 | 0 | 9 | 0 | 928 |
-| last720d | 2024-12-31 | 64 | 651 | 0 | 23 | 0 | 2319 |
+| 30d | 2026-11-22 | 4 | 44 | 2 | 0 | 0 | 128 |
+| last60d | 2026-10-23 | 7 | 76 | 2 | 0 | 0 | 193 |
+| 90d | 2026-09-23 | 10 | 100 | 2 | 1 | 0 | 247 |
+| last180d | 2026-06-25 | 21 | 211 | 2 | 4 | 0 | 632 |
+| 360d | 2025-12-27 | 42 | 359 | 2 | 8 | 0 | 928 |
+| last720d | 2025-01-01 | 64 | 651 | 2 | 23 | 0 | 2319 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for SchemaCrawler lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:17Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:20Z._
