@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 321459986,
       "digest": "sha256:ee71cebae2a8c2fe765e2e0aba2f622e2422565b9d006b139c8045b5f3944e9f",
-      "download_count": 78,
+      "download_count": 84,
       "created_at": "2026-12-20T05:05:50Z",
       "updated_at": "2026-12-20T05:06:00Z",
       "browser_download_url": "https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.1.0/schemacrawler-18.1.0-bin.zip"
