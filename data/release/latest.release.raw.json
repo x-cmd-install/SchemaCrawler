@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 322976199,
       "digest": "sha256:bfa26ef09bdb2ddf6bf55e6457b86965639c598c500f72ac3b6f6262ffbec579",
-      "download_count": 1,
+      "download_count": 21,
       "created_at": "2026-12-27T03:30:44Z",
       "updated_at": "2026-12-27T03:30:54Z",
       "browser_download_url": "https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.1.1/schemacrawler-18.1.1-bin.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:9962c302ae237a5709fa458e068e7b9302b5f9ccebab6b211d7a9d6c4a30cb50",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-27T03:30:44Z",
       "updated_at": "2026-12-27T03:30:44Z",
       "browser_download_url": "https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.1.1/schemacrawler-18.1.1-bin.zip.SHA-512"
