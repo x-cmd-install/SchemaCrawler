@@ -14,15 +14,15 @@ x install SchemaCrawler
 
 ## 代码洞察
 
-合计: **130,315** 行代码（覆盖前 5 种语言、共 **944** 个文件）。
+合计: **138,215** 行代码（覆盖前 5 种语言、共 **1045** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Html | 62,223 | 0 | 3,534 | 48 |
-| Java | 51,077 | 7,646 | 10,089 | 677 |
+| Html | 62,198 | 0 | 3,534 | 48 |
+| Java | 58,837 | 8,851 | 11,566 | 799 |
 | Sql | 4,959 | 751 | 366 | 154 |
-| Json | 4,417 | 0 | 0 | 13 |
-| Yaml | 2,886 | 92 | 1 | 52 |
+| Json | 4,490 | 0 | 0 | 18 |
+| Xml | 3,035 | 51 | 185 | 26 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,35 +42,35 @@ x install SchemaCrawler
 
 ## 发布
 
-- **最新版本**: `early-access-release` (2026-12-27)
-- **最近提交**: 2026-12-27
+- **最新版本**: `early-access-release` (2026-12-28)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 1,841 · **Fork**: 207 · **开放 issue**: 425 · **贡献者**: 3
+- **Star**: 1,842 · **Fork**: 207 · **开放 issue**: 425 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 262 · **已合并 PR**: 1186 · **开放 PR**: 0 · **已关闭 issue**: 425 · **开放 issue**: 0 · **提交数**: 12304
+- **发布数**: 263 · **已合并 PR**: 1192 · **开放 PR**: 0 · **已关闭 issue**: 425 · **开放 issue**: 0 · **提交数**: 12927
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 51 | 0 | 0 | 0 | 131 |
-| last60d | 2026-10-29 | 8 | 86 | 0 | 0 | 0 | 208 |
-| 90d | 2026-09-29 | 10 | 104 | 0 | 0 | 0 | 266 |
-| last180d | 2026-07-01 | 21 | 223 | 0 | 4 | 0 | 648 |
-| 360d | 2026-01-02 | 40 | 370 | 0 | 7 | 0 | 928 |
-| last720d | 2025-01-07 | 65 | 663 | 0 | 23 | 0 | 2336 |
+| 30d | 2026-11-29 | 5 | 56 | 0 | 0 | 0 | 171 |
+| last60d | 2026-10-30 | 9 | 91 | 0 | 0 | 0 | 260 |
+| 90d | 2026-09-30 | 10 | 110 | 0 | 0 | 0 | 331 |
+| last180d | 2026-07-02 | 22 | 229 | 0 | 4 | 0 | 773 |
+| 360d | 2026-01-03 | 41 | 375 | 0 | 7 | 0 | 1148 |
+| last720d | 2025-01-08 | 66 | 669 | 0 | 23 | 0 | 2890 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [schemacrawler-18.1.1-bin.zip](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.1.1/schemacrawler-18.1.1-bin.zip) | 308.0 MiB | `other` |
-| [schemacrawler-18.1.1-bin.zip.SHA-512](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.1.1/schemacrawler-18.1.1-bin.zip.SHA-512) | 129 B | `other` |
+| [schemacrawler-18.2.0-bin.zip](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.2.0/schemacrawler-18.2.0-bin.zip) | 308.2 MiB | `other` |
+| [schemacrawler-18.2.0-bin.zip.SHA-512](https://github.com/schemacrawler/SchemaCrawler/releases/download/v18.2.0/schemacrawler-18.2.0-bin.zip.SHA-512) | 129 B | `other` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ SchemaCrawler 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:00:04Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:06:38Z._
