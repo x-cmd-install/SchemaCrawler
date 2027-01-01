@@ -14,14 +14,14 @@ x install SchemaCrawler
 
 ## Code insight
 
-Total: **138,905** lines of code across **1046** files in the top 5 languages.
+Total: **146,808** lines of code across **1046** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Html | 62,182 | 0 | 3,534 | 48 |
-| Java | 59,646 | 8,991 | 11,728 | 807 |
+| Html | 69,824 | 0 | 3,890 | 48 |
+| Java | 59,647 | 8,991 | 11,728 | 807 |
 | Sql | 4,837 | 716 | 348 | 147 |
-| Json | 4,490 | 0 | 0 | 18 |
+| Json | 4,652 | 0 | 0 | 18 |
 | Xml | 3,049 | 53 | 185 | 26 |
 
 ## OpenSSF Scorecard
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 1199 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12944
+- **Releases**: 263 · **Merged PRs**: 1200 · **Open PRs**: 0 · **Closed issues**: 425 · **Open issues**: 0 · **Commits**: 12945
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 5 | 61 | 0 | 0 | 0 | 188 |
-| last60d | 2026-11-01 | 8 | 97 | 0 | 0 | 0 | 277 |
-| 90d | 2026-10-02 | 10 | 117 | 0 | 0 | 0 | 348 |
-| last180d | 2026-07-04 | 22 | 231 | 0 | 4 | 0 | 790 |
-| 360d | 2026-01-05 | 41 | 380 | 0 | 6 | 0 | 1165 |
-| last720d | 2025-01-10 | 66 | 676 | 0 | 23 | 0 | 2906 |
+| 30d | 2026-12-02 | 5 | 62 | 0 | 0 | 0 | 189 |
+| last60d | 2026-11-02 | 8 | 98 | 0 | 0 | 0 | 278 |
+| 90d | 2026-10-03 | 10 | 117 | 0 | 0 | 0 | 349 |
+| last180d | 2026-07-05 | 22 | 229 | 0 | 4 | 0 | 791 |
+| 360d | 2026-01-06 | 41 | 381 | 0 | 6 | 0 | 1166 |
+| last720d | 2025-01-11 | 66 | 675 | 0 | 22 | 0 | 2902 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for SchemaCrawler lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:02:03Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:34:38Z._
