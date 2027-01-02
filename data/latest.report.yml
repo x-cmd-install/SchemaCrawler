@@ -2,28 +2,28 @@ about:
   description: "Free database schema discovery and comprehension tool"
   license: NOASSERTION
   homepage: http://www.schemacrawler.com/
-  head: 1524830
+  head: a962877
   archived: false
   latestVersion: "early-access-release"
   latestRelease: "v18.2.0"
   latestPrerelease: "early-access-release"
-  collectedAt: 2027-01-01T06:34:18Z
+  collectedAt: 2027-01-02T05:52:50Z
 timeline:
   created: 2015-07-18
-  lastCommit: 2026-12-31
-  lastVersion: 2026-12-31
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
   lastRelease: 2026-12-28
-  lastPrerelease: 2026-12-31
+  lastPrerelease: 2027-01-01
 popularity:
   star: 1842
   watcher: 43
   fork: 207
   release: 263
   contributor: 3
-  pullRequest: 2147
+  pullRequest: 2149
   issue: 425
 language:
-  Java: 2923680
+  Java: 2928593
   HTML: 1849149
   TSQL: 51198
   FreeMarker: 20213
@@ -32,72 +32,72 @@ language:
   PLSQL: 10412
   CSS: 3257
   Dockerfile: 2695
-  Shell: 1068
+  Shell: 1276
   Mermaid: 916
+  Batchfile: 842
   JavaScript: 825
-  Batchfile: 630
   Ruby: 355
   Mustache: 119
-totalBytes: 4887772
+totalBytes: 4893105
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
     mergedPR: 62
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 189
+    commit: 193
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 8
-    mergedPR: 98
+    mergedPR: 100
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 278
+    commit: 282
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 10
-    mergedPR: 117
+    mergedPR: 119
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 349
+    commit: 353
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 22
-    mergedPR: 229
+    mergedPR: 230
     openPR: 0
     closedIssue: 4
     openIssue: 0
-    commit: 791
+    commit: 795
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 41
-    mergedPR: 381
+    mergedPR: 383
     openPR: 0
     closedIssue: 6
     openIssue: 0
-    commit: 1166
+    commit: 1170
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 66
     mergedPR: 675
     openPR: 0
     closedIssue: 22
     openIssue: 0
-    commit: 2902
+    commit: 2885
 total:
   release: 263
-  mergedPR: 1200
+  mergedPR: 1202
   openPR: 0
   closedIssue: 425
   openIssue: 0
-  commit: 12945
+  commit: 12949
 ---
 path: /home/runner/.x-repo/github.com/schemacrawler/SchemaCrawler
-collectedAt: 2027-01-01T06:34:33Z
+collectedAt: 2027-01-02T05:53:04Z
 loc:
   Html:
     code: 69824
@@ -105,12 +105,12 @@ loc:
     blanks: 3890
     files: 48
   Java:
-    code: 59647
-    comments: 8991
-    blanks: 11728
-    files: 807
+    code: 59742
+    comments: 8995
+    blanks: 11739
+    files: 808
   Sql:
-    code: 4837
+    code: 4865
     comments: 716
     blanks: 348
     files: 147
@@ -191,14 +191,14 @@ loc:
     files: 4
   Text:
     code: 0
-    comments: 74085
-    blanks: 32353
+    comments: 73466
+    blanks: 32018
     files: 288
 total:
-  code: 155563
-  comments: 84228
-  blanks: 50883
-  files: 1431
+  code: 155686
+  comments: 83613
+  blanks: 50559
+  files: 1432
 ---
 date: "2026-11-30"
 repo:
@@ -362,4 +362,4 @@ checks:
       - 'Info:   0 out of   1 npmCommand dependencies pinned'
       - 'Info:   0 out of   2 containerImage dependencies pinned'
 ---
-{"id":501452738,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAld0CM4d44_C","tag_name":"v18.2.0","target_commitish":"main","name":"v18.2.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-28T20:38:15Z","updated_at":"2026-12-28T20:49:05Z","published_at":"2026-12-28T20:47:05Z","assets":[{"id":960800270,"node_id":"RA_kwDOAld0CM45RKYO","name":"schemacrawler-18.2.0-bin.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":323168777,"digest":"sha256:afcfd689ac343a519db119f16c75a6db63583ee710769f1b265d39be2069d755","download_count":18,"created_at":"2026-12-28T20:46:44Z","updated_at":"2026-12-28T20:47:04Z"},{"id":960800267,"node_id":"RA_kwDOAld0CM45RKYL","name":"schemacrawler-18.2.0-bin.zip.SHA-512","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":129,"digest":"sha256:57279b6058e0e1ec684e9cab57dabe8f17a78abe744a017af4b25bd9665e8bd7","download_count":4,"created_at":"2026-12-28T20:46:44Z","updated_at":"2026-12-28T20:46:44Z"}],"body":"<!-- docker-image-provenance:start -->\n## Docker Image Provenance\n\n**Image Reference:** `docker.io/schemacrawler/schemacrawler@sha256:ad22e88f11d81f061e983d79330a1d33763cc1d50b4e4c6e62194151488e2a22`\n\n**Digest:** `sha256:ad22e88f11d81f061e983d79330a1d33763cc1d50b4e4c6e62194151488e2a22`\n\n**Attestation Status:** Signed provenance available\n\n[View attestation](https://github.com/schemacrawler/SchemaCrawler/attestations/88047183)\n<!-- docker-image-provenance:end -->\n\nSchemaCrawler  release at last commit 2def3a0345a76554c476017941712466151c3dc5\nSee the change history at https://www.schemacrawler.com/changes-report.html\n\n\n## What's Changed\n* Manage licenses by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2630\n* Lint and diagram offline catalog snapshots, including from the MCP server by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2631\n* Import schemacrawler-ai-core from SchemaCrawler-AI as schemacrawler-ai-tools by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2632\n* Bump chainguard-dev/actions/setup-gitsign from 1.8.6 to 1.8.7 by @dependabot[bot] in https://github.com/schemacrawler/SchemaCrawler/pull/2633\n* Move SchemaCrawler AI tools module to SchemaCrawler by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2634\n* Prepare for next release by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2635\n\n\n**Full Changelog**: https://github.com/schemacrawler/SchemaCrawler/compare/v18.1.1...v18.2.0","mentions_count":2}
+{"id":501452738,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAld0CM4d44_C","tag_name":"v18.2.0","target_commitish":"main","name":"v18.2.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-28T20:38:15Z","updated_at":"2026-12-28T20:49:05Z","published_at":"2026-12-28T20:47:05Z","assets":[{"id":960800270,"node_id":"RA_kwDOAld0CM45RKYO","name":"schemacrawler-18.2.0-bin.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":323168777,"digest":"sha256:afcfd689ac343a519db119f16c75a6db63583ee710769f1b265d39be2069d755","download_count":27,"created_at":"2026-12-28T20:46:44Z","updated_at":"2026-12-28T20:47:04Z"},{"id":960800267,"node_id":"RA_kwDOAld0CM45RKYL","name":"schemacrawler-18.2.0-bin.zip.SHA-512","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":129,"digest":"sha256:57279b6058e0e1ec684e9cab57dabe8f17a78abe744a017af4b25bd9665e8bd7","download_count":4,"created_at":"2026-12-28T20:46:44Z","updated_at":"2026-12-28T20:46:44Z"}],"body":"<!-- docker-image-provenance:start -->\n## Docker Image Provenance\n\n**Image Reference:** `docker.io/schemacrawler/schemacrawler@sha256:ad22e88f11d81f061e983d79330a1d33763cc1d50b4e4c6e62194151488e2a22`\n\n**Digest:** `sha256:ad22e88f11d81f061e983d79330a1d33763cc1d50b4e4c6e62194151488e2a22`\n\n**Attestation Status:** Signed provenance available\n\n[View attestation](https://github.com/schemacrawler/SchemaCrawler/attestations/88047183)\n<!-- docker-image-provenance:end -->\n\nSchemaCrawler  release at last commit 2def3a0345a76554c476017941712466151c3dc5\nSee the change history at https://www.schemacrawler.com/changes-report.html\n\n\n## What's Changed\n* Manage licenses by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2630\n* Lint and diagram offline catalog snapshots, including from the MCP server by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2631\n* Import schemacrawler-ai-core from SchemaCrawler-AI as schemacrawler-ai-tools by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2632\n* Bump chainguard-dev/actions/setup-gitsign from 1.8.6 to 1.8.7 by @dependabot[bot] in https://github.com/schemacrawler/SchemaCrawler/pull/2633\n* Move SchemaCrawler AI tools module to SchemaCrawler by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2634\n* Prepare for next release by @sualeh in https://github.com/schemacrawler/SchemaCrawler/pull/2635\n\n\n**Full Changelog**: https://github.com/schemacrawler/SchemaCrawler/compare/v18.1.1...v18.2.0","mentions_count":2}
